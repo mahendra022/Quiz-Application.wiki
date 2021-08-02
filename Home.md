@@ -21,7 +21,7 @@ feature :
 
 -----
 
-![Show score](https://github.com/mahendra022/Quiz-Application/blob/master/mockup/Group%202.png)
+![Show score](https://github.com/mahendra022/Quiz-Application/blob/master/mockup/Group%201.png)
 
 
 thankyou for your attention.
