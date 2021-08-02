@@ -1,6 +1,8 @@
 Welcome to the Quiz-Application!!
 
 i try learn dart and flutter with create this app!!
+i just making simple app for beginner like me 
+
 
 ![Home Screen app](https://github.com/mahendra022/Quiz-Application/blob/master/mockup/Group%203.png)
 
